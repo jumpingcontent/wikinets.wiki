@@ -1,1 +1,1 @@
-Welcome to the papertiger wiki!
+Welcome to the woodencheetahs wiki!
